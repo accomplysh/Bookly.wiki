@@ -1,0 +1,2 @@
+The purpose of this repo is to develop my MVC 5 skills from a Beginner to Expert level.
+Bookly is a project that will replicate a library system which contains a database of books, patrons, dates books were checked-out, checked-in, duration of time the book can be checked out for, number of renewals, past due dates, late fees, payments, suggesting patrons books to check-out based on the previous books they have checked out, and a short survey about the type of books they are interested in.
